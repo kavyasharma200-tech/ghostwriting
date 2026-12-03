@@ -189,5 +189,22 @@
     ]
    }
   ]
+ },
+ {
+  "day": "2026-12-02",
+  "read": 249,
+  "pages": 5770,
+  "errors": 1,
+  "flagged": [
+   {
+    "id": "2612.04118v1",
+    "title": "Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems",
+    "page": 14,
+    "text": "** Severity: ** medium In several multi-app tasks, the PlanController’s ‘next_subtask‘ field shows semantic differences between successful and failed traces. The failed model tends to produce less specific or differently",
+    "how": [
+     "off the page"
+    ]
+   }
+  ]
  }
 ]

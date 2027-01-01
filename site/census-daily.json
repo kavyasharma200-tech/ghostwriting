@@ -342,5 +342,22 @@
   "pages": 6612,
   "errors": 3,
   "flagged": []
+ },
+ {
+  "day": "2026-12-31",
+  "read": 249,
+  "pages": 6039,
+  "errors": 1,
+  "flagged": [
+   {
+    "id": "2612.50412v1",
+    "title": "ClawDojo: Safe, Programmable Defense Testing for Personal Agents",
+    "page": 4,
+    "text": "Hooks G A T E W A Y Heartbeat CLI OpenClaw File Sys. Call LLM WhatsApp Slack Discord Tool Call System prompt and context Context Compaction Event Handler Runtime Browser Memory Mocked data for tool results Everything not",
+    "how": [
+     "invisible render mode"
+    ]
+   }
+  ]
  }
 ]
